@@ -1,0 +1,22 @@
+{
+  "name": "gemma4-31b-l4",
+  "description": "Gemma 4 31B IT Q4_K_M on Colab L4 (24 GB, low CU burn ~3-4.8 CU/hr)",
+  "gpu": "L4",
+  "high_mem": false,
+  "engine": "llamacpp",
+  "repo": "lmstudio-community/gemma-4-31B-it-GGUF",
+  "quant": "Q4_K_M",
+  "served_model_name": "gemma-4-31B-it-Q4_K_M",
+  "context": 32768,
+  "min_disk_gb": 35,
+  "reasoning": true,
+  "input": ["text", "image"],
+  "pi_api": "anthropic-messages",
+  "extra_args": [
+    "--jinja",
+    "--flash-attn", "on",
+    "-ctk", "q8_0",
+    "-ctv", "q8_0",
+    "-ngl", "99"
+  ]
+}

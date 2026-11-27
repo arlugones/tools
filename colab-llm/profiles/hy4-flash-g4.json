@@ -1,0 +1,16 @@
+{
+  "name": "hy4-flash-g4",
+  "description": "Tencent Hy4-Flash (220B MoE, 12B active) on Colab G4 via Project Maya",
+  "gpu": "G4",
+  "high_mem": false,
+  "engine": "maya",
+  "maya_model": "hy4-flash",
+  "maya_ref": "v1.1.74",
+  "served_model_name": "hy4-flash",
+  "context": 131072,
+  "min_disk_gb": 160,
+  "reasoning": true,
+  "input": ["text", "image"],
+  "pi_api": "anthropic-messages",
+  "extra_args": []
+}

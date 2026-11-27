@@ -1,0 +1,19 @@
+{
+  "name": "qwen3.8-27b-g4",
+  "description": "Qwen 3.8 27B FP8 on Colab G4 (96 GB, 131K context, native coder tool calling)",
+  "gpu": "G4",
+  "high_mem": false,
+  "engine": "vllm",
+  "repo": "Qwen/Qwen3.8-27B-FP8",
+  "served_model_name": "Qwen3.8-27B-FP8",
+  "context": 131072,
+  "min_disk_gb": 50,
+  "reasoning": true,
+  "input": ["text", "image"],
+  "pi_api": "openai-completions",
+  "extra_args": [
+    "--enable-auto-tool-choice",
+    "--tool-call-parser", "qwen3_coder",
+    "--reasoning-parser", "qwen3"
+  ]
+}

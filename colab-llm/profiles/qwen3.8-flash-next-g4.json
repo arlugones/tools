@@ -1,0 +1,22 @@
+{
+  "name": "qwen3.8-flash-next-g4",
+  "description": "Qwen 3.8 Flash Next (125B+51B N-gram, 6B active) Q4_K_M on Colab G4 via llama.cpp",
+  "gpu": "G4",
+  "high_mem": false,
+  "engine": "llamacpp",
+  "repo": "AtomicChat/Qwen3.8-Flash-Next-GGUF",
+  "quant": "Q4_K_M",
+  "served_model_name": "Qwen3.8-Flash-Next-Q4_K_M",
+  "context": 131072,
+  "min_disk_gb": 140,
+  "reasoning": true,
+  "input": ["text", "image"],
+  "pi_api": "anthropic-messages",
+  "extra_args": [
+    "--jinja",
+    "--flash-attn", "on",
+    "-ctk", "q8_0",
+    "-ctv", "q8_0",
+    "-ngl", "99"
+  ]
+}

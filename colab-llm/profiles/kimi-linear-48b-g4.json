@@ -1,0 +1,18 @@
+{
+  "name": "kimi-linear-48b-g4",
+  "description": "Moonshot Kimi-Linear 48B-A3B Instruct FP8 on Colab G4 (96 GB, 131K ctx)",
+  "gpu": "G4",
+  "high_mem": false,
+  "engine": "vllm",
+  "repo": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+  "served_model_name": "Kimi-Linear-48B-A3B-Instruct",
+  "context": 131072,
+  "min_disk_gb": 110,
+  "reasoning": false,
+  "trust_remote_code": true,
+  "input": ["text"],
+  "pi_api": "openai-completions",
+  "extra_args": [
+    "--quantization", "fp8"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "kimi-dev-72b-g4",
+  "description": "Moonshot Kimi-Dev 72B (SWE/coding) FP8 on Colab G4 (96 GB)",
+  "gpu": "G4",
+  "high_mem": false,
+  "engine": "vllm",
+  "repo": "moonshotai/Kimi-Dev-72B",
+  "served_model_name": "Kimi-Dev-72B",
+  "context": 65536,
+  "min_disk_gb": 155,
+  "reasoning": true,
+  "input": ["text"],
+  "pi_api": "openai-completions",
+  "extra_args": [
+    "--quantization", "fp8",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser", "hermes"
+  ]
+}

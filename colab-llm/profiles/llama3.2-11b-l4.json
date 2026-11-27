@@ -1,0 +1,21 @@
+{
+  "name": "llama3.2-11b-l4",
+  "description": "Meta Llama 3.2 11B Vision Instruct on Colab L4 (24 GB, FP8)",
+  "gpu": "L4",
+  "high_mem": false,
+  "engine": "vllm",
+  "repo": "meta-llama/Llama-3.2-11B-Vision-Instruct",
+  "served_model_name": "Llama-3.2-11B-Vision-Instruct",
+  "context": 32768,
+  "min_disk_gb": 35,
+  "reasoning": false,
+  "requires_hf_token": true,
+  "input": ["text", "image"],
+  "pi_api": "openai-completions",
+  "extra_args": [
+    "--quantization", "fp8",
+    "--max-num-seqs", "4",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser", "llama3_json"
+  ]
+}

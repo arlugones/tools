@@ -1,0 +1,21 @@
+{
+  "name": "gemma4-31b-g4",
+  "description": "Gemma 4 31B IT full BF16 on Colab G4 (96 GB, native reasoning + tool calling)",
+  "gpu": "G4",
+  "high_mem": false,
+  "engine": "vllm",
+  "repo": "google/gemma-4-31B-it",
+  "served_model_name": "gemma-4-31B-it",
+  "context": 131072,
+  "min_disk_gb": 80,
+  "reasoning": true,
+  "requires_hf_token": true,
+  "input": ["text", "image"],
+  "pi_api": "openai-completions",
+  "extra_args": [
+    "--kv-cache-dtype", "fp8",
+    "--reasoning-parser", "gemma4",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser", "gemma4"
+  ]
+}
